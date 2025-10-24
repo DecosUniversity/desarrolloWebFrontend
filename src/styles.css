@@ -5,6 +5,9 @@
   --accent:#2563eb;
   --accent-600:#1e40af;
   --radius:10px;
+  --purple-600: #6b21a8;
+  --purple-500: #8b5cf6;
+  --purple-400: #a78bfa;
 }
 *{box-sizing:border-box}
 body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);margin:0;color:#111}
@@ -24,3 +27,5 @@ button.btn.secondary{background:#e6e9ef;color:#111}
 .grid{display:grid;grid-template-columns:1fr 320px;gap:16px}
 .center{display:flex;align-items:center}
 .status{font-weight:600;color:var(--accent-600)}
+
+/* Themed nav and hero styles */
